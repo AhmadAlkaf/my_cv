@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية | أحمد محمد الوي الكاف</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --light-gray: #f4f7f6;
+            --text-color: #333;
+            --sidebar-bg: #34495e;
+            --sidebar-text: #ecf0f1;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--light-gray);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+        .resume-container {
+            display: flex;
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        /* --- Sidebar --- */
+        .sidebar {
+            background-color: var(--sidebar-bg);
+            color: var(--sidebar-text);
+            padding: 30px;
+            width: 35%;
+            min-width: 280px;
+        }
+        .profile-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .profile-header h1 {
+            font-size: 2em;
+            margin-bottom: 5px;
+            font-family: 'Lato', sans-serif;
+        }
+        .profile-header h2 {
+            font-size: 1.1em;
+            font-weight: 400;
+            color: var(--secondary-color);
+        }
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+        .sidebar-title {
+            font-size: 1.2em;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .contact-info li, .languages li {
+            list-style: none;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .contact-info i {
+            margin-left: 15px; /* Margin for RTL */
+            width: 20px;
+            text-align: center;
+            color: var(--secondary-color);
+        }
+        .skills-list .skill-category {
+            font-weight: 700;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            color: #bdc3c7;
+        }
+        .skill-tag {
+            display: inline-block;
+            background-color: #4a627a;
+            color: var(--sidebar-text);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            margin: 3px;
+        }
+
+        /* --- Main Content --- */
+        .main-content {
+            padding: 40px;
+            width: 65%;
+        }
+        .main-section {
+            margin-bottom: 30px;
+        }
+        .main-title {
+            font-size: 1.8em;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .main-section p {
+            font-size: 1.05em;
+        }
+        .job-entry {
+            margin-bottom: 25px;
+        }
+        .job-title {
+            font-size: 1.2em;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+        .job-company {
+            font-size: 1em;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .job-description {
+            list-style-position: inside;
+            padding-right: 5px;
+        }
+        .job-description li {
+            margin-bottom: 8px;
+        }
+        .education-entry {
+            margin-bottom: 15px;
+        }
+        
+        /* --- Responsive Design --- */
+        @media (max-width: 800px) {
+            .resume-container {
+                flex-direction: column;
+                margin: 0;
+                border-radius: 0;
+            }
+            .sidebar, .main-content {
+                width: 100%;
+                min-width: unset;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-header">
+                <h1>أحمد الكاف</h1>
+                <h2>مطور برمجيات وخبير اختبار أنظمة</h2>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">معلومات الاتصال</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone"></i><span>776548281</span></li>
+                    <li><i class="fas fa-envelope"></i><span>sda.201195@gmail.com</span></li>
+                    <li><i class="fas fa-map-marker-alt"></i><span>تريم، حضرموت، اليمن</span></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">المهارات التقنية</h3>
+                <div class="skills-list">
+                    <p class="skill-category">لغات البرمجة</p>
+                    <span class="skill-tag">Ruby</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">JavaScript</span>
+                    
+                    <p class="skill-category">أطر العمل والتقنيات</p>
+                    <span class="skill-tag">Ruby on Rails</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">HTML5 & CSS3</span>
+                    
+                    <p class="skill-category">قواعد البيانات</p>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">Access</span>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">اللغات</h3>
+                <ul class="languages">
+                    <li><strong>العربية:</strong>&nbsp; اللغة الأم</li>
+                    <li><strong>الإنجليزية:</strong>&nbsp; مستوى جيد جدا</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <section class="main-section">
+                <h2 class="main-title">الملخص الاحترافي</h2>
+                <p>مطور واجهات خلفية (Back-End) متخصص وشغوف، يمتلك خبرة مثبتة في تصميم وتطوير حلول برمجية قوية باستخدام Ruby on Rails. أتمتع بمهارات قيادية في إدارة الفرق التقنية والإشراف على دورة حياة المشاريع، بالإضافة إلى خبرة عميقة كخبير في اختبار الأنظمة وضمان جودتها (QA)، مما يضمن تقديم منتجات برمجية موثوقة وعالية الجودة.</p>
+            </section>
+
+            <section class="main-section">
+                <h2 class="main-title">الخبرة المهنية</h2>
+                
+                <div class="job-entry">
+                    <h3 class="job-title">مطور واجهات خلفية (Back-End Developer)</h3>
+                    <p class="job-company">ClickApps</p>
+                    <ul class="job-description">
+                        <li>تطوير وصيانة تطبيقات الويب من جانب الخادم باستخدام Ruby و Ruby on Rails.</li>
+                        <li>تصميم واجهات برمجة تطبيقات (APIs) فعالة للتعاون مع فرق الواجهات الأمامية.</li>
+                        <li>تحسين أداء التطبيقات وسرعة استجابة قواعد البيانات لضمان تجربة مستخدم سلسة.</li>
+                    </ul>
+                </div>
+                
+                <div class="job-entry">
+                    <h3 class="job-title">قائد فريق تقني (Technical Team Leader)</h3>
+                    <p class="job-company">Tech Valley</p>
+                    <ul class="job-description">
+                        <li>قيادة وتوجيه الفريق التقني في تنفيذ المشاريع البرمجية وضمان الالتزام بالمعايير الفنية.</li>
+                        <li>الإشراف على عمليات مراجعة الأكواد (Code Review) لضمان جودة المنتج النهائي.</li>
+                    </ul>
+                </div>
+
+                <div class="job-entry">
+                    <h3 class="job-title">خبير اختبار برمجيات (Software QA Tester)</h3>
+                    <p class="job-company">Jisr</p>
+                    <ul class="job-description">
+                        <li>تنفيذ اختبارات شاملة (يدوية وآلية) على تطبيقات Ruby لتحديد الأخطاء والثغرات.</li>
+                        <li>إعداد تقارير مفصلة عن الأخطاء والمساهمة في تحسين جودة المنتجات البرمجية بشكل كبير.</li>
+                    </ul>
+                </div>
+
+                <div class="job-entry">
+                    <h3 class="job-title">قائد فريق ومطور ويب</h3>
+                    <p class="job-company">مركز المعلومات، جامعة حضرموت</p>
+                    <ul class="job-description">
+                        <li>قيادة فريق لتطوير الموقع الرسمي للجامعة ونظام تسجيل الطلاب الإلكتروني من الصفر.</li>
+                        <li>إطلاق نظام ناجح ساهم في تبسيط عملية التسجيل لأكثر من 5000 طالب سنوياً.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="main-section">
+                <h2 class="main-title">التعليم والشهادات</h2>
+                <div class="education-entry">
+                    <h3 class="job-title">بكالوريوس في نظم المعلومات</h3>
+                    <p class="job-company">جامعة الاحقاف، اليمن - 2018</p>
+                </div>
+                <div class="education-entry">
+                    <h3 class="job-title">أبرز الدورات التدريبية</h3>
+                    <p>إدارة المشاريع (2023) | الذكاء الاصطناعي (2022) | تطوير الويب (2021) | الأمن السيبراني (2018) | إدارة قواعد البيانات (2017)</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
